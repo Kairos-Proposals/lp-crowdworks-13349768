@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kairos ご提案｜MediaBrain株式会社 様 営業・紹介パートナーシップ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal-deep:#0B4A47;
+    --teal-mid:#12615D;
+    --jade:#22A382;
+    --jade-light:#BFE3D4;
+    --gold:#D9A94E;
+    --ink:#12263A;
+    --mist:#F4F7F5;
+    --paper:#FBFCFA;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Noto Sans JP',sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.85;
+    font-weight:300;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.brand{
+    font-family:'Zen Kaku Gothic New',sans-serif;
+    font-weight:900;
+  }
+  .en{
+    font-family:'Space Grotesk',sans-serif;
+  }
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+
+  /* ===== HEADER ===== */
+  header{
+    position:absolute;
+    top:0;left:0;right:0;
+    z-index:10;
+    padding:28px 0;
+  }
+  header .wrap{display:flex;justify-content:space-between;align-items:center;}
+  .logo{
+    color:#fff;
+    font-size:22px;
+    letter-spacing:0.08em;
+  }
+  .logo span{color:var(--gold);}
+  .header-tag{
+    color:rgba(255,255,255,0.75);
+    font-size:12px;
+    letter-spacing:0.15em;
+    font-family:'Space Grotesk',sans-serif;
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    background:
+      radial-gradient(circle at 15% 25%, rgba(217,169,78,0.18), transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(34,163,130,0.35), transparent 55%),
+      linear-gradient(160deg, var(--teal-deep) 0%, var(--teal-mid) 55%, #0A3836 100%);
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+  }
+  .network{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+  }
+  .node{
+    position:absolute;
+    border-radius:50%;
+    background:var(--gold);
+    box-shadow:0 0 24px rgba(217,169,78,0.7);
+  }
+  .node.n1{width:10px;height:10px;top:18%;left:12%;}
+  .node.n2{width:6px;height:6px;top:32%;left:28%;background:var(--jade-light);box-shadow:0 0 14px rgba(191,227,212,0.8);}
+  .node.n3{width:14px;height:14px;top:60%;left:20%;}
+  .node.n4{width:8px;height:8px;top:75%;left:42%;background:var(--jade-light);box-shadow:0 0 14px rgba(191,227,212,0.8);}
+  .node.n5{width:12px;height:12px;top:22%;left:78%;}
+  .node.n6{width:7px;height:7px;top:48%;left:88%;background:var(--jade-light);}
+  .node.n7{width:9px;height:9px;top:80%;left:70%;}
+  .node.n8{width:5px;height:5px;top:10%;left:55%;background:var(--jade-light);}
+  .line{
+    position:absolute;
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(217,169,78,0.5), transparent);
+    transform-origin:left center;
+  }
+  .l1{top:19%;left:12%;width:280px;transform:rotate(18deg);}
+  .l2{top:33%;left:28%;width:340px;transform:rotate(-8deg);}
+  .l3{top:61%;left:20%;width:260px;transform:rotate(10deg);}
+  .l4{top:24%;left:55%;width:300px;transform:rotate(35deg);}
+  .l5{top:49%;left:55%;width:340px;transform:rotate(-14deg);}
+  .l6{top:76%;left:42%;width:300px;transform:rotate(-4deg);}
+
+  .hero-inner{
+    position:relative;
+    z-index:2;
+    width:100%;
+    padding-top:40px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--gold);
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13px;
+    letter-spacing:0.2em;
+    margin-bottom:28px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:36px;height:1px;
+    background:var(--gold);
+  }
+  .hero h1{
+    color:#fff;
+    font-size:clamp(34px,5.5vw,64px);
+    line-height:1.4;
+    letter-spacing:0.02em;
+    margin-bottom:28px;
+  }
+  .hero h1 .accent{
+    color:var(--jade-light);
+  }
+  .hero p.lead{
+    color:rgba(255,255,255,0.82);
+    font-size:16px;
+    max-width:560px;
+    font-weight:300;
+    margin-bottom:44px;
+  }
+  .hero-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:28px;
+    color:rgba(255,255,255,0.6);
+    font-size:12px;
+    font-family:'Space Grotesk',sans-serif;
+    letter-spacing:0.08em;
+  }
+  .hero-meta div{
+    border-left:2px solid var(--gold);
+    padding-left:12px;
+  }
+  .hero-meta b{
+    display:block;
+    color:#fff;
+    font-size:14px;
+    font-family:'Noto Sans JP',sans-serif;
+    margin-top:2px;
+  }
+  .scroll-cue{
+    position:absolute;
+    bottom:36px;left:24px;
+    color:rgba(255,255,255,0.5);
+    font-size:11px;
+    letter-spacing:0.3em;
+    font-family:'Space Grotesk',sans-serif;
+    writing-mode:vertical-rl;
+  }
+
+  /* ===== SECTION GENERAL ===== */
+  section{
+    padding:100px 0;
+    position:relative;
+  }
+  .section-tag{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:12px;
+    letter-spacing:0.25em;
+    color:var(--jade);
+    margin-bottom:16px;
+    display:block;
+  }
+  .section-title{
+    font-size:clamp(26px,3.5vw,38px);
+    color:var(--ink);
+    margin-bottom:28px;
+    line-height:1.5;
+  }
+
+  /* ===== UNDERSTANDING ===== */
+  .understand{
+    background:var(--mist);
+  }
+  .understand .wrap{
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    gap:60px;
+    align-items:start;
+  }
+  .understand-visual{
+    position:relative;
+    height:360px;
+    border-radius:6px;
+    background:linear-gradient(135deg, var(--teal-deep), var(--teal-mid));
+    overflow:hidden;
+  }
+  .understand-visual::before{
+    content:'MB × AI';
+    position:absolute;
+    right:24px;bottom:20px;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:56px;
+    font-weight:700;
+    color:rgba(255,255,255,0.08);
+    letter-spacing:0.05em;
+  }
+  .grid-map{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size:32px 32px;
+  }
+  .map-dot{
+    position:absolute;
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--gold);
+  }
+  .md1{top:28%;left:20%;}
+  .md2{top:55%;left:38%;background:var(--jade-light);}
+  .md3{top:40%;left:64%;}
+  .md4{top:70%;left:78%;background:var(--jade-light);}
+  .map-path{
+    position:absolute;
+    border-top:1.5px dashed rgba(217,169,78,0.6);
+  }
+  .mp1{top:31%;left:23%;width:150px;transform:rotate(18deg);}
+  .mp2{top:57%;left:41%;width:220px;transform:rotate(-10deg);}
+
+  .understand-copy p{
+    margin-bottom:18px;
+    color:#2c3e40;
+    font-size:15.5px;
+  }
+  .understand-copy .highlight{
+    background:linear-gradient(to top, rgba(217,169,78,0.35) 40%, transparent 40%);
+    font-weight:500;
+  }
+
+  /* ===== VALUE CARDS ===== */
+  .value{
+    background:var(--paper);
+  }
+  .value-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    margin-top:20px;
+  }
+  .value-card{
+    border:1px solid #e3e8e5;
+    border-radius:8px;
+    padding:36px 28px;
+    background:#fff;
+    position:relative;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .value-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(11,74,71,0.1);
+    border-color:var(--jade);
+  }
+  .value-num{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13px;
+    color:var(--gold);
+    letter-spacing:0.15em;
+    margin-bottom:18px;
+    display:block;
+  }
+  .value-card h3{
+    font-size:18px;
+    margin-bottom:14px;
+    color:var(--teal-deep);
+    line-height:1.6;
+  }
+  .value-card p{
+    font-size:14px;
+    color:#4b5c58;
+  }
+  .value-card.wide{grid-column:span 1;}
+
+  @media(max-width:900px){
+    .value-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:640px){
+    .value-grid{grid-template-columns:1fr;}
+  }
+
+  /* ===== PROCESS ===== */
+  .process{
+    background:linear-gradient(180deg, var(--mist), #EDF2EF);
+  }
+  .timeline{
+    position:relative;
+    margin-top:50px;
+    padding-left:2px;
+  }
+  .timeline::before{
+    content:'';
+    position:absolute;
+    left:22px;top:6px;bottom:6px;
+    width:2px;
+    background:linear-gradient(180deg, var(--gold), var(--jade));
+  }
+  .step{
+    position:relative;
+    padding:0 0 48px 64px;
+  }
+  .step:last-child{padding-bottom:0;}
+  .step::before{
+    content:attr(data-step);
+    position:absolute;
+    left:0;top:0;
+    width:46px;height:46px;
+    border-radius:50%;
+    background:#fff;
+    border:2px solid var(--gold);
+    color:var(--teal-deep);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:15px;
+  }
+  .step h3{
+    font-size:18px;
+    color:var(--teal-deep);
+    margin-bottom:8px;
+  }
+  .step p{
+    font-size:14.5px;
+    color:#465552;
+    max-width:600px;
+  }
+  .step .tag{
+    display:inline-block;
+    margin-top:10px;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    color:#fff;
+    background:var(--jade);
+    padding:3px 10px;
+    border-radius:12px;
+  }
+
+  /* ===== CLOSING ===== */
+  .closing{
+    background:linear-gradient(160deg, #0A3836 0%, var(--teal-deep) 55%, var(--teal-mid) 100%);
+    color:#fff;
+    text-align:center;
+    overflow:hidden;
+    position:relative;
+  }
+  .closing::before{
+    content:'';
+    position:absolute;
+    width:600px;height:600px;
+    border-radius:50%;
+    border:1px solid rgba(217,169,78,0.15);
+    top:-300px;left:50%;
+    transform:translateX(-50%);
+  }
+  .closing::after{
+    content:'';
+    position:absolute;
+    width:420px;height:420px;
+    border-radius:50%;
+    border:1px solid rgba(191,227,212,0.15);
+    bottom:-260px;right:8%;
+  }
+  .closing .wrap{position:relative;z-index:2;}
+  .closing .section-tag{color:var(--jade-light);}
+  .closing h2{
+    color:#fff;
+    font-size:clamp(26px,4vw,40px);
+    margin-bottom:22px;
+    line-height:1.6;
+  }
+  .closing p{
+    color:rgba(255,255,255,0.78);
+    max-width:560px;
+    margin:0 auto 42px;
+    font-size:15px;
+  }
+  .cta-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    background:var(--gold);
+    color:var(--ink);
+    font-family:'Zen Kaku Gothic New',sans-serif;
+    font-weight:700;
+    padding:18px 40px;
+    border-radius:4px;
+    font-size:16px;
+    letter-spacing:0.05em;
+    transition:transform .2s ease, background .2s ease;
+  }
+  .cta-btn:hover{
+    transform:translateY(-3px);
+    background:#e6bb66;
+  }
+  .closing-foot{
+    margin-top:56px;
+    padding-top:26px;
+    border-top:1px solid rgba(255,255,255,0.15);
+    font-size:12px;
+    color:rgba(255,255,255,0.45);
+    font-family:'Space Grotesk',sans-serif;
+    letter-spacing:0.08em;
+  }
+
+  @media(max-width:820px){
+    .understand .wrap{grid-template-columns:1fr;}
+    .understand-visual{height:260px;}
+  }
+  @media(max-width:600px){
+    section{padding:70px 0;}
+    header{padding:20px 0;}
+    .hero-meta{gap:18px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Kairos<span>.</span></div>
+    <div class="header-tag en">PROPOSAL FOR MEDIABRAIN INC.</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="network">
+    <div class="line l1"></div>
+    <div class="line l2"></div>
+    <div class="line l3"></div>
+    <div class="line l4"></div>
+    <div class="line l5"></div>
+    <div class="line l6"></div>
+    <div class="node n1"></div>
+    <div class="node n2"></div>
+    <div class="node n3"></div>
+    <div class="node n4"></div>
+    <div class="node n5"></div>
+    <div class="node n6"></div>
+    <div class="node n7"></div>
+    <div class="node n8"></div>
+  </div>
+  <div class="hero-inner wrap">
+    <span class="eyebrow">KAIROS × MEDIABRAIN — PARTNERSHIP PROPOSAL</span>
+    <h1>越境する開発力を、<br><span class="accent">次のご縁</span>へつなぐ。</h1>
+    <p class="lead">
+      東南アジアのエンジニアチームと生成AIを掛け合わせた、貴社の新しいグローバル開発事業。<br>
+      その最初の一歩を、Kairosの紹介ネットワークと提案力でご一緒します。
+    </p>
+    <div class="hero-meta">
+      <div>MODEL<b>完全成果報酬</b></div>
+      <div>SCOPE<b>営業・紹介パートナー</b></div>
+      <div>FORM<b>個人 / 法人 両対応</b></div>
+      <div>TARGET BUDGET<b>¥150,000〜¥200,000</b></div>
+    </div>
+  </div>
+  <div class="scroll-cue">SCROLL</div>
+</section>
+
+<section class="understand">
+  <div class="wrap">
+    <div class="understand-visual">
+      <div class="grid-map"></div>
+      <div class="map-dot md1"></div>
+      <div class="map-dot md2"></div>
+      <div class="map-dot md3"></div>
+      <div class="map-dot md4"></div>
+      <div class="map-path mp1"></div>
+      <div class="map-path mp2"></div>
+    </div>
+    <div class="understand-copy">
+      <span class="section-tag">UNDERSTANDING</span>
+      <h2 class="section-title">「AIネイティブなグローバル開発事業」<br>という、まだ誰も走っていない道。</h2>
+      <p>
+        MediaBrain株式会社様が今回立ち上げられるのは、東南アジアのエンジニアチームと生成AIを掛け合わせた、
+        <span class="highlight">従来の受託開発とは異なる新しい開発体制</span>だと理解しています。
+        生成AI開発・Webシステム・SaaS・MVP開発など対象領域が広く、かつ立ち上げ初期だからこそ、
+        固定費をかけずに <span class="highlight">「成果が出た分だけ報いる」営業パートナー</span> を求めていらっしゃるのではないでしょうか。
+      </p>
+      <p>
+        一方で、営業・紹介パートナーには単なる案件の取り次ぎだけでなく、
+        AI開発・システム開発の中身をある程度理解し、相手の課題感を汲み取って的確に橋渡しできる目利き力が求められます。
+        ここに、Web制作・システム開発の現場に立ち続けてきたKairosの経験が活きると考えています。
+      </p>
+      <p>
+        私たちは単なる紹介者としてではなく、<span class="highlight">貴社の新規事業の初期フェーズを一緒に育てるパートナー</span>として
+        この募集にご提案いたします。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="value">
+  <div class="wrap">
+    <span class="section-tag">WHAT KAIROS BRINGS</span>
+    <h2 class="section-title">Kairosが貴社に提供できる、5つの価値。</h2>
+    <div class="value-grid">
+      <div class="value-card">
+        <span class="value-num en">01 / NETWORK</span>
+        <h3>Web制作・開発現場で培った紹介ネットワーク</h3>
+        <p>日頃からWeb制作・システム開発の案件をお預かりする中で接点を持つ、事業会社・代理店・フリーランス経営者のネットワークを活用し、生成AI/SaaS/MVP開発のニーズを掘り起こします。</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num en">02 / TRANSLATION</span>
+        <h3>案件の中身を理解し、提案書に翻訳する力</h3>
+        <p>AI開発・Webシステム・MVPそれぞれの勘所を理解した上で、クライアントの要望をヒアリングし、貴社が動きやすい形の提案資料・要件整理に落とし込みます。</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num en">03 / FLEXIBLE</span>
+        <h3>完全成果報酬に適した、身軽な営業体制</h3>
+        <p>固定費を持たない小回りの利く体制だからこそ、成果報酬モデルとの相性が良く、立ち上げ期の投資対効果を重視する貴社の方針にフィットします。</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num en">04 / CREDIBILITY</span>
+        <h3>自社の開発実績を背にした、一次商談の温度づくり</h3>
+        <p>Kairos自身がWeb・システム開発を手がけるチームであることを活かし、「開発を理解している紹介者」として初回商談での信頼構築をサポートします。</p>
+      </div>
+      <div class="value-card">
+        <span class="value-num en">05 / VISIBILITY</span>
+        <h3>紹介状況・成果の可視化とレポーティング</h3>
+        <p>紹介した案件がどのフェーズにあるか、成果報酬の対象になり得るかを定期的に共有し、貴社側の管理負担を最小限に抑えます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <span class="section-tag">HOW WE START</span>
+    <h2 class="section-title">ご契約から成果報酬発生までの、想定の流れ。</h2>
+    <div class="timeline">
+      <div class="step" data-step="01">
+        <h3>キックオフ・すり合わせ</h3>
+        <p>対象領域（生成AI開発／Webシステム／SaaS／MVP開発）、ターゲットとなる企業像、成果報酬の条件を短時間のオンラインMTGで確認します。</p>
+        <span class="tag en">WEEK 1</span>
+      </div>
+      <div class="step" data-step="02">
+        <h3>紹介活動の開始</h3>
+        <p>既存ネットワークへの打診に加え、Kairos名義での新規開拓も並行して実施。反応があった見込み先の情報を随時共有します。</p>
+        <span class="tag en">WEEK 1-4</span>
+      </div>
+      <div class="step" data-step="03">
+        <h3>商談同席・提案サポート</h3>
+        <p>必要に応じて初回商談に同席し、要件のヒアリングや資料整理をサポート。貴社の商談工数を軽くする形で伴走します。</p>
+        <span class="tag en">AS NEEDED</span>
+      </div>
+      <div class="step" data-step="04">
+        <h3>成約・成果報酬の精算</h3>
+        <p>成約後は取り決めた条件に基づき成果報酬を精算。継続的な紹介関係として、次の案件へのご相談も歓迎です。</p>
+        <span class="tag en">ONGOING</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <span class="section-tag en">NEXT STEP</span>
+    <h2>まずは30分、<br>お互いの温度感をすり合わせませんか。</h2>
+    <p>
+      貴社が描く「AIネイティブなグローバル開発事業」の解像度をもう少し伺えれば、
+      Kairosがどの領域で最も貢献できるか、より具体的な動き方をご提案できます。
+    </p>
+    <a href="#" class="cta-btn">ご相談・お問い合わせはこちら →</a>
+    <div class="closing-foot">
+      KAIROS — Web制作・システム開発チーム ／ 本提案は MediaBrain株式会社 様の募集内容に基づき作成しています
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
